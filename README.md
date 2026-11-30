@@ -1,3 +1,5 @@
+![Icon of a dark teal document page with a folded corner, content bars and a golden bookmark ribbon](assets/intro.svg)
+
 <div align="center">
 
 # AVTR-1
