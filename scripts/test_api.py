@@ -149,7 +149,10 @@ def main() -> None:
         print(f"Starting server on {server_url}...")
         server_proc = subprocess.Popen(
             [
-                sys.executable, "-m", "avtr1_renderer.api.app",
+                sys.executable, "-m", "uvicorn",
+                "avtr1_renderer.api.app:app",
+                "--host", "0.0.0.0",
+                "--port", str(args.port),
             ],
             env={**__import__("os").environ},
         )
