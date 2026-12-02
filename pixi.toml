@@ -81,6 +81,7 @@ python = "==3.12"
 
 [feature.streamer.tasks]
 interactive-demo = { cmd = "python scripts/run_local_stream.py", description = "Run the interactive WebRTC streaming demo" }
+test-mock = { cmd = "python -m unittest discover -s tests -p test_mock_renderer.py", description = "Test the offline mock renderer" }
 
 [feature.streamer.pypi-dependencies]
 avtr1-renderer = { path = ".", editable = true }
@@ -88,6 +89,7 @@ avtr1-renderer = { path = ".", editable = true }
 fastapi = ">=0.111.0"
 uvicorn = ">=0.30.6"
 numpy = ">=2.1.1"
+opencv-python-headless = ">=4.11.0.86,<5"
 pydantic-settings = ">=2.10.1"
 httpx = ">=0.26.0"
 openai = ">=1.58.1"
